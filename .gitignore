@@ -11,3 +11,12 @@ esborranys/
 *.pfx
 id_rsa
 id_ed25519
+
+# Pràctica 4: màquines virtuals i fitxers temporals
+*.vdi
+*.vmdk
+*.vhd
+*.ova
+*.iso
+~$*
+.~lock.*
