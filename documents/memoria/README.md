@@ -1,54 +1,29 @@
-# Memòria del projecte SSH segur
+# Estat actual de la memòria del projecte SSH
 
-Aquesta carpeta segueix l'estructura de la Pràctica 5. Convertiu cada esquelet en text continu i citeu les fonts reals. No inventeu execucions, resultats, incidències resoltes, pressupostos detallats ni bibliografia. Les dates del cronograma són planificades.
+Actualitzat el 13/12/2026. Aquesta pàgina resumeix què està documentat al repositori i què continua pendent, sense presentar plans com si foren resultats executats.
 
-## Índex
-| Fitxer | Apartat |
-| --- | --- |
-| 00-resum.md | Resum i paraules clau |
-| 01-introduccio.md | 1. Introducció i context |
-| 02-objectius.md | 2. Objectius i indicadors |
-| 03-analisi.md | 3. Anàlisi inicial i requeriments |
-| 04-normativa.md | 4. Normativa i estàndards |
-| 05-planificacio.md | 5. Planificació i organització |
-| 06-disseny.md | 6. Disseny de la solució |
-| 07-pressupost.md | 7. Pressupost |
-| 08-execucio.md | 8. Execució i implementació |
-| 09-proves.md | 9. Proves i validació |
-| 10-incidencies.md | 10. Incidències i solucions |
-| 11-seguretat.md | 11. Seguretat, prevenció i medi ambient |
-| 12-conclusions.md | 12. Conclusions i millores |
-| 13-bibliografia.md | 13. Bibliografia |
+## Dades confirmades al repositori
 
-## Inventari de fonts i evidències
-| Font | Estat | Ús previst i límit |
-| --- | --- | --- |
-| documents/document-repte.md | Disponible | Context, abast, cinc objectius específics, requisits i pressupost addicional previst de 0 €. |
-| documents/fitxes/A1-inventari-riscos.md | Disponible | Activitat planificada; la matriu s'ha d'elaborar durant l'execució. |
-| documents/fitxes/A2-reforc-ssh.md | Disponible | Proposta planificada; no prova que la configuració s'haja aplicat. |
-| documents/fitxes/A3-proves-client.md | Disponible | Activitat i resultats esperats; sense resultats executats. |
-| documents/cronograma.md | Disponible | Dates, responsables i dependències planificades. |
-| README.md i favorits.md | Disponibles | Context, abast i eines previstes o preferides. |
-| Issues #1–#10 i tauler original | Disponibles | Traçabilitat; les tasques obertes no acrediten execució. |
-| Issues NM1–NM4 (#18–#21) i tauler de memòria | Disponibles | Seguiment dels quatre blocs i dates de lliurament. |
-| configuracio/README.md | Disponible, només planificació | Encara no hi ha configuracions reals d'OpenSSH o tallafoc. |
-| documents/fase1-plantejament.md | No trobat | Part del context està al Document de Repte. |
-| documents/metodologia.md | No trobat | Sense document separat de metodologia. |
-| documents/pressupost.md | No trobat | Només consta 0 € addicionals al Document de Repte; sense desglossament. |
-| documents/diari-grup.md | No trobat | Sense diari de sessions realitzades. |
-| documents/planols/ | Carpeta buida | No hi ha plànols ni esquemes de xarxa. |
-| proves/pla-proves.md | No trobat | A3 proposa proves; no hi ha pla separat ni resultats. |
-| proves/ i evidencies/ | Sense evidències | Sense sortides, captures o registres de proves. |
-| Incidències i resolucions de laboratori | Sense resultats | Les issues descriuen tasques previstes, no resolucions reals. |
+- **TEMA:** SSH segur.
+- **Títol:** Disseny i verificació d'un accés remot segur amb SSH en una xarxa de laboratori.
+- **Alumne i GitHub:** Mykyta Hroda (Serafim4k).
+- **Objectius específics:** 5, codificats OE1–OE5, amb indicadors a [02-objectius.md](02-objectius.md). Coincideixen amb els cinc objectius del Document de Repte.
+- **Requeriments:** 30, codificats RQ-01–RQ-30, vinculats als objectius a [03-analisi.md](03-analisi.md). Són criteris planificats; les proves associades encara no s'han executat.
+- **Pressupost addicional previst:** 0 € IVA inclòs, segons el Document de Repte. El desglossament actual és a [07-pressupost.md](07-pressupost.md) i a [documents/pressupost.md](../pressupost.md). Aquest últim fitxer s'ha creat ara com a estimació transparent perquè no existia el pressupost de P4 citat a la guia; no s'ha fet passar per un lliurament anterior.
+- **Incidències NM:** NM1 #18, NM2 #19, NM3 #20 i NM4 #21.
 
-## Abast comprovat
-En la consulta de les etiquetes publicades no consta p4-fase4, p4-fase5 ni p4-execucio. L'etiqueta publicada més recent disponible és lliurament-practica3; per això l'abast és anterior a p4-fase4 fins que es publique una etiqueta posterior.
+## Estat de lliurament i execució
 
-Fins que hi haja evidència d'execució, els apartats 8–11 han de ser previsió i les proves han de constar com a pendents. Separeu resultats esperats i obtinguts.
+La consulta de les etiquetes del repositori només ha trobat lliurament-practica3; no hi apareixen p4-fase4, p4-fase5 ni p4-execucio. Per tant, no s'ha creat cap etiqueta P4 nova ni s'ha afirmat que hi haja una execució que no està acreditada. La resposta que Moodle va mostrar per a la pregunta de l'etiqueta P4 (p4-execucio) s'ha de contrastar amb el professorat perquè no coincideix amb l'estat verificat del repositori.
 
-## Punts de control
-- Actualitzar l'etiqueta P4 quan se'n publique una.
-- Completar matriu de riscos, pla de proves i inventari d'evidències amb dades reals.
-- Incorporar només configuracions i registres del laboratori autoritzat, sense secrets.
-- Calcular el nombre de requisits a partir de la llista aprovada i les pàgines quan el document estiga redactat.
-- L'única xifra pressupostària actual és 0 € de despesa addicional prevista.
+El Document de Repte limita l'abast actual a la planificació. No hi ha evidències de proves de laboratori, captures, registres ni configuracions reals d'OpenSSH o del tallafoc. Els apartats d'execució, proves i incidències han de separar els resultats esperats dels resultats obtinguts i mantindre l'estat pendent fins que les proves es facen.
+
+## Pendents abans del PDF final
+
+- Revisar i completar els apartats 1 i 4–6 i 8–13 a partir de fonts i dades reals del projecte.
+- Afegir només diagrames, configuracions, proves i evidències que existisquen.
+- Tancar el pressupost amb preus verificables si es demana el cost econòmic complet dels recursos, no sols la despesa addicional.
+- Redactar el resum quan la resta de la memòria estiga estable.
+- Exportar el document final a PDF i comptar les pàgines del cos. **El nombre de pàgines no està determinat encara** perquè no existeix un PDF final.
+
+Les qüestions de Moodle que mostren respostes numèriques incompatibles amb aquestes dades s'han de confirmar amb el professorat; no s'alteraran els fets del projecte per a forçar una coincidència amb un valor no sustentat.
