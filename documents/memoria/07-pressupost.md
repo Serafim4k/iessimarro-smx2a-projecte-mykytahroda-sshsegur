@@ -4,6 +4,8 @@
 
 El Document de Repte estableix un pressupost addicional de 0 €, perquè el projecte aprofita l'ordinador i el programari ja disponibles. Aquest apartat reflecteix la despesa prevista per executar el projecte; no és una taxació del valor de l'equip existent. No s'ha documentat cap compra nova ni cap servei de pagament.
 
+El desglossament i els criteris de càlcul estan a [documents/pressupost.md](../pressupost.md). Aquest fitxer s'ha preparat ara perquè el repositori no contenia el document de pressupost de la pràctica 4 que cita la guia de memòria; no es presenta com un lliurament anterior.
+
 ## Desglossament de la despesa addicional
 
 | Concepte | Quantitat | Base imposable | IVA | Total |
@@ -13,7 +15,7 @@ El Document de Repte estableix un pressupost addicional de 0 €, perquè el pro
 | Eines de documentació i control de versions disponibles | 1 conjunt | 0 € | 0 € | 0 € |
 | **Total de despesa addicional prevista** |  | **0 €** | **0 €** | **0 €** |
 
-**Import total previst, IVA inclòs: 0 €.** No hi ha una base imposable ni IVA repercutit perquè no es preveu cap adquisició. Els recursos existents es consignen a 0 € només per a aquest pressupost de despesa addicional; no se n'afirma que el seu valor econòmic de mercat siga zero.
+**Import total de despesa addicional prevista, IVA inclòs: 0 €.** No hi ha una base imposable ni IVA repercutit perquè no es preveu cap adquisició. Els recursos existents es consignen a 0 € només per a aquest pressupost de despesa addicional; no se n'afirma que el seu valor econòmic de mercat siga zero.
 
 ## Justificació i fonts
 
